@@ -1,0 +1,7 @@
+{
+  "titulo": "{{TITULO}}",
+  "descricao": "Escreva aqui, em uma ou duas frases, do que trata a palestra e para quem ela é.",
+  "data": "{{DATA}}",
+  "evento": "",
+  "local": ""
+}

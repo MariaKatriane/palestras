@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Diagrama de exemplo">
+  <rect width="900" height="500" fill="#16233a" />
+  <rect x="6" y="6" width="888" height="488" fill="none" stroke="#24354f" stroke-width="3" stroke-dasharray="14 10" />
+  <g font-family="system-ui, sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <rect x="60" y="200" width="180" height="90" rx="6" fill="#0e1626" stroke="#8b9ab4" stroke-width="2" />
+    <text x="150" y="252" fill="#eaeef6">Cliente</text>
+    <rect x="360" y="200" width="180" height="90" rx="6" fill="#0e1626" stroke="#ffc24b" stroke-width="2" />
+    <text x="450" y="252" fill="#ffc24b">Interface</text>
+    <rect x="660" y="110" width="180" height="90" rx="6" fill="#0e1626" stroke="#8b9ab4" stroke-width="2" />
+    <text x="750" y="162" fill="#eaeef6">Concreto A</text>
+    <rect x="660" y="290" width="180" height="90" rx="6" fill="#0e1626" stroke="#8b9ab4" stroke-width="2" />
+    <text x="750" y="342" fill="#eaeef6">Concreto B</text>
+  </g>
+  <g stroke="#8b9ab4" stroke-width="2" fill="none">
+    <path d="M240 245 L350 245" marker-end="url(#seta)" />
+    <path d="M540 230 L600 230 L600 155 L650 155" marker-end="url(#seta)" />
+    <path d="M540 260 L600 260 L600 335 L650 335" marker-end="url(#seta)" />
+  </g>
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b9ab4" />
+    </marker>
+  </defs>
+  <text x="450" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" fill="#8b9ab4">diagrama de exemplo · 900 × 500</text>
+</svg>

@@ -1,0 +1,181 @@
+/* Ajustes por cima do tema night, para casar com a página inicial. */
+
+:root {
+  --r-background-color: #fff0f6;
+  --r-main-color: #3b1a2c;
+  --r-heading-color: #a61e4d;
+  --r-selection-background-color: #fcc2d7;
+  --r-selection-color: #3b1a2c;
+  --r-heading-font: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --r-main-font: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --r-link-color: #d6336c;
+  --r-link-color-dark: #a61e4d;
+  --r-link-color-hover: #e64980;
+  --r-heading-letter-spacing: -0.02em;
+  --r-heading-text-transform: none;
+  /* Poppins é mais larga que a fonte anterior: escala menor que a do night (40px, 3.77/2.11/1.55em). */
+  --r-main-font-size: 32px;
+  --r-heading1-size: 2.8em;
+  --r-heading2-size: 1.75em;
+  --r-heading3-size: 1.35em;
+}
+
+.reveal .slides section {
+  text-align: left;
+}
+
+.reveal blockquote {
+  border-left: 3px solid #d6336c;
+  background: none;
+  box-shadow: none;
+  font-style: italic;
+  padding: 0.2em 0 0.2em 1em;
+  width: 100%;
+}
+
+.reveal pre {
+  box-shadow: none;
+  border: 1px solid #fcc2d7;
+  width: 100%;
+}
+
+/* Volta para o índice: discreto, some durante a apresentação em tela cheia. */
+.voltar {
+  position: fixed;
+  top: 1rem;
+  left: 1.2rem;
+  z-index: 30;
+  font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #a61e4d;
+  text-decoration: none;
+  opacity: 0.45;
+  transition: opacity 0.15s ease;
+}
+
+.voltar:hover,
+.voltar:focus-visible {
+  opacity: 1;
+  color: #d6336c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voltar {
+    transition: none;
+  }
+}
+
+/* Rosa: fundo em degradê, destaques e tabelas */
+.reveal-viewport {
+  background: linear-gradient(135deg, #fff7fa 0%, #fde4ee 55%, #f3e5fb 100%);
+}
+
+.reveal strong {
+  color: #a61e4d;
+}
+
+.reveal em {
+  color: #d6336c;
+}
+
+.reveal .progress {
+  color: #d6336c;
+}
+
+.reveal .controls {
+  color: #d6336c;
+}
+
+.reveal .slide-number {
+  background: transparent;
+  color: #a61e4d;
+}
+
+.reveal ul,
+.reveal ol {
+  display: block;
+}
+
+.reveal table th,
+.reveal table td {
+  border-bottom: 1px solid #fcc2d7;
+  padding: 0.3em 0.6em;
+  font-size: 0.8em;
+}
+
+.reveal table th {
+  color: #a61e4d;
+}
+
+.reveal section img {
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.reveal .etapa {
+  display: inline-block;
+  background: #d6336c;
+  color: #fff;
+  font-size: 0.45em;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.3em 1.1em;
+  border-radius: 999px;
+  margin-bottom: 0.8em;
+}
+
+.reveal .caixa {
+  background: linear-gradient(135deg, #d6336c, #a61e4d);
+  color: #fff;
+  border-radius: 22px;
+  padding: 0.6em 1em;
+  font-size: 0.85em;
+}
+
+.reveal .caixa strong {
+  color: #ffe9a8;
+}
+
+.reveal .pequeno {
+  font-size: 0.7em;
+}
+
+.reveal pre {
+  font-size: 0.72em;
+}
+
+.reveal pre code {
+  max-height: 480px;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+.reveal .caixa em {
+  color: #fff;
+}
+
+/* Todos os slides ocupam a mesma largura: o conteúdo começa sempre na mesma margem. */
+.reveal .slides section {
+  width: 100%;
+}
+
+.reveal table {
+  margin-left: 0;
+  width: 100%;
+}
+
+.reveal .diagrama {
+  display: flex;
+  justify-content: center;
+  margin: 0.4em 0;
+}
+
+.reveal .diagrama svg {
+  width: 100%;
+  max-width: 100% !important;
+  max-height: 380px;
+  height: auto;
+}

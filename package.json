@@ -1,0 +1,21 @@
+{
+  "name": "palestras-katriane",
+  "version": "1.0.0",
+  "description": "Acervo de palestras da Maria Katriane em reveal.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "nova": "node scripts/nova-palestra.mjs"
+  },
+  "author": "Maria Katriane",
+  "license": "MIT",
+  "dependencies": {
+    "mermaid": "^12.4.1",
+    "reveal.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

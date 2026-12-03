@@ -1,0 +1,246 @@
+:root {
+  --tinta: #0e1626;
+  --tinta-alta: #16233a;
+  --papel: #eaeef6;
+  --apagado: #8b9ab4;
+  --lampada: #ffc24b;
+  --regua: #24354f;
+
+  --display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --texto: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--tinta);
+  color: var(--papel);
+  font-family: var(--texto);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--papel);
+  text-decoration-color: var(--regua);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: var(--lampada);
+}
+
+:focus-visible {
+  outline: 2px solid var(--lampada);
+  outline-offset: 3px;
+}
+
+kbd {
+  font-family: var(--display);
+  font-size: 0.78em;
+  font-weight: 700;
+  border: 1px solid var(--regua);
+  border-radius: 3px;
+  padding: 0.05em 0.35em;
+  color: var(--papel);
+}
+
+/* Abertura: o herói é um slide de verdade, na proporção 16:9 */
+
+.abertura {
+  padding: clamp(1rem, 4vw, 4rem) clamp(1rem, 4vw, 4rem) 0;
+}
+
+.projecao {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.projecao::before {
+  content: '';
+  position: absolute;
+  inset: -12% -6%;
+  background: radial-gradient(60% 60% at 50% 40%, rgba(255, 194, 75, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+.tela {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  min-height: 320px;
+  border: 1px solid var(--regua);
+  background: linear-gradient(160deg, var(--tinta-alta), var(--tinta) 70%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: clamp(1.5rem, 5vw, 4.5rem);
+}
+
+.tela__autor {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  color: var(--lampada);
+}
+
+.tela__titulo {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(3.2rem, 12vw, 9rem);
+  line-height: 0.86;
+  letter-spacing: -0.035em;
+}
+
+.tela__legenda {
+  margin: 0.4rem 0 0;
+  max-width: 46ch;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  color: var(--apagado);
+}
+
+/* Corpo: trilho fixo + lista editorial */
+
+.corpo {
+  max-width: 1120px;
+  margin: clamp(3rem, 8vw, 6rem) auto 0;
+  padding: 0 clamp(1rem, 4vw, 4rem);
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: 3rem;
+  border-top: 2px solid var(--lampada);
+  padding-top: 1.2rem;
+}
+
+.rail__texto {
+  margin: 0 0 1.2rem;
+  font-size: 0.95rem;
+  color: var(--apagado);
+}
+
+.rail__contagem {
+  margin: 0 0 1.2rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--papel);
+}
+
+.lista {
+  min-width: 0;
+}
+
+.palestra {
+  padding: clamp(1.8rem, 4vw, 2.8rem) 0;
+  border-top: 1px solid var(--regua);
+}
+
+.lista .palestra:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.palestra__ano {
+  display: block;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--lampada);
+  margin-bottom: 0.5rem;
+}
+
+.palestra__titulo {
+  margin: 0 0 0.7rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.8rem, 4.2vw, 2.9rem);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  max-width: 20ch;
+}
+
+.palestra__descricao {
+  margin: 0 0 1.1rem;
+  max-width: 62ch;
+  font-size: 1.0625rem;
+}
+
+.palestra__contexto {
+  margin: 0 0 1.4rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--apagado);
+}
+
+.palestra__acao {
+  display: inline-block;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--tinta);
+  background: var(--lampada);
+  padding: 0.6rem 1.3rem;
+  text-decoration: none;
+  border: 1px solid var(--lampada);
+}
+
+.palestra__acao:hover,
+.palestra__acao:focus-visible {
+  background: transparent;
+  color: var(--lampada);
+}
+
+.vazio {
+  color: var(--apagado);
+  max-width: 52ch;
+}
+
+.vazio code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  color: var(--papel);
+}
+
+.rodape {
+  max-width: 1120px;
+  margin: clamp(4rem, 10vw, 8rem) auto 0;
+  padding: 1.5rem clamp(1rem, 4vw, 4rem) 3rem;
+  border-top: 1px solid var(--regua);
+  font-size: 0.9rem;
+  color: var(--apagado);
+}
+
+@media (max-width: 760px) {
+  .corpo {
+    grid-template-columns: 1fr;
+  }
+
+  .rail {
+    position: static;
+  }
+
+  .tela {
+    aspect-ratio: auto;
+    min-height: 0;
+    padding-block: clamp(3rem, 14vw, 5rem);
+  }
+}
